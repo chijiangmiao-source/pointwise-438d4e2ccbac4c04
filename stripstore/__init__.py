@@ -1,0 +1,1 @@
+"""Rolling mill strip archive."""
